@@ -1,0 +1,4 @@
+/ -> 200
+/applications -> 200
+/profile -> 200
+/does-not-exist -> 200
