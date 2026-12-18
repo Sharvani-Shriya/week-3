@@ -57,12 +57,10 @@ Unknown URLs inside the app render the `NotFound` page through the `*` route. `l
 
 ## Screenshots
 
-| Route | Screenshot |
-|---|---|
-| Overview (`/`) | ![Overview](screenshots/overview.png) |
-| Applications (`/applications`) | ![Applications](screenshots/applications.png) |
-| Profile (`/profile`) | ![Profile](screenshots/profile.png) |
-| Not found (any other path) | ![Not found](screenshots/not-found.png) |
+- [Overview (`/`)](https://github.com/Sharvani-Shriya/week-3/blob/main/week-03/placement-dashboard/screenshots/overview.png)
+- [Applications (`/applications`)](https://github.com/Sharvani-Shriya/week-3/blob/main/week-03/placement-dashboard/screenshots/applications.png)
+- [Profile (`/profile`)](https://github.com/Sharvani-Shriya/week-3/blob/main/week-03/placement-dashboard/screenshots/profile.png)
+- [Not found (any other path)](https://github.com/Sharvani-Shriya/week-3/blob/main/week-03/placement-dashboard/screenshots/not-found.png)
 
 ## Verification
 
