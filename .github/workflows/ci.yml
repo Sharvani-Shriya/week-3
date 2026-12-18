@@ -1,5 +1,7 @@
 name: CI
 on: [push, workflow_dispatch]
+permissions:
+  contents: write
 defaults:
   run:
     working-directory: week-03/placement-dashboard
@@ -19,3 +21,9 @@ jobs:
         with:
           name: screenshots
           path: week-03/placement-dashboard/screenshots
+      - name: Commit screenshots to the repo
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -f screenshots/*.png
+          git diff --cached --quiet || (git commit -m "Add route screenshots [skip ci]" && git push)
